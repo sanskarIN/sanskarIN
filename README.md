@@ -18,6 +18,10 @@ I focus on making software useful, reliable, and accessible.
 [RepoDNA](https://github.com/sanskarIN/RepoDNA) · [LineLoom](https://github.com/sanskarIN/LineLoom) · [LateBrake (Pre-release)](https://github.com/sanskarIN/latebrake)  
 [Awesome Tech Atlas](https://github.com/sanskarIN/awesome-tech-atlas)
 
+**Learn programming with LangSteps**
+
+[LangSteps](https://sanskarin.github.io/LangSteps/) — Free, open-source programming education with guided lessons, examples, quizzes, and browser-based progress tracking. [Source code](https://github.com/sanskarIN/LangSteps)
+
 **Support my work (optional)**
 
 [GitHub Sponsors](https://github.com/sponsors/sanskarIN) · [Buy Me a Coffee](https://buymeacoffee.com/sanskarIN) · [Razorpay](https://razorpay.me/@SanskarCodes) · [PayPal](https://paypal.me/SanskarCodes)
